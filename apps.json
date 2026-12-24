@@ -1,0 +1,62 @@
+{
+  "name": "自用 LiveContainer 源",
+  "subtitle": "APP / Asspp / Beans Music",
+  "description": "仅收录自用应用，下载地址均指向原项目 GitHub Release。",
+  "tintColor": "#3B82F6",
+  "apps": [
+    {
+      "name": "APP",
+      "bundleIdentifier": "com.pxx917144686.App",
+      "developerName": "pxx917144686",
+      "subtitle": "iOS 应用下载与签名工具",
+      "localizedDescription": "iOS 应用下载、降级、签名等工具。",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "3.3.1",
+          "date": "2026-12-24T08:51:10Z",
+          "localizedDescription": "修改一些内容。",
+          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.1/APP_3.3.1.ipa",
+          "size": 70117452,
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
+      "name": "Asspp",
+      "bundleIdentifier": "wiki.qaq.Asspp",
+      "developerName": "Lakr233",
+      "subtitle": "The ultimate multi-region App Store assistant",
+      "localizedDescription": "支持多账号、跨区下载和历史版本管理的 App Store 辅助工具。",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "4.2.2",
+          "date": "2026-10-20T03:30:07Z",
+          "localizedDescription": "恢复 Apple 返回空 HTTP 500 时的版本固定请求下载；更新 ApplePackage；改进账号、设备标识和界面布局。",
+          "downloadURL": "https://github.com/Lakr233/Asspp/releases/download/4.2.2/Asspp.ipa",
+          "size": 16458246,
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
+      "name": "Beans Music",
+      "bundleIdentifier": "com.beans.app",
+      "developerName": "XIaodou0416",
+      "subtitle": "使用 SwiftUI 开发的多平台音乐播放器",
+      "localizedDescription": "聚合网易云音乐和 QQ 音乐的 SwiftUI 音乐播放器。",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "1.6.6",
+          "date": "2026-09-06T12:41:29Z",
+          "localizedDescription": "增加网易云音乐和 QQ 音乐歌单广场搜索；优化封面缓存、歌词滑动、播放流畅度和 QQ 音乐会员播放问题。",
+          "downloadURL": "https://github.com/XIaodou0416/Beans-Music/releases/download/v1.6.6/Beans-unsigned.ipa",
+          "size": 8761833,
+          "minOSVersion": "16.0"
+        }
+      ]
+    }
+  ]
+}
