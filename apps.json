@@ -20,7 +20,8 @@
           "size": 70117452,
           "minOSVersion": "17.0"
         }
-      ]
+      ],
+      "iconURL": "https://raw.githubusercontent.com/mrsojn18-spec/livecontainer-source/main/icons/app.png"
     },
     {
       "name": "Asspp",
@@ -38,7 +39,8 @@
           "size": 16458246,
           "minOSVersion": "17.0"
         }
-      ]
+      ],
+      "iconURL": "https://raw.githubusercontent.com/mrsojn18-spec/livecontainer-source/main/icons/asspp.png"
     },
     {
       "name": "Beans Music",
@@ -56,7 +58,9 @@
           "size": 8761833,
           "minOSVersion": "16.0"
         }
-      ]
+      ],
+      "iconURL": "https://raw.githubusercontent.com/mrsojn18-spec/livecontainer-source/main/icons/beans.png"
     }
-  ]
+  ],
+  "iconURL": "https://raw.githubusercontent.com/mrsojn18-spec/livecontainer-source/main/icons/source.png"
 }
